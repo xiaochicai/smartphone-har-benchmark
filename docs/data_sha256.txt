@@ -1,0 +1,10 @@
+# SHA-256 fingerprints. Paths are relative to the dataset root.
+f6e6b292704438261f0283b2a82659ab0661447dc16520938bdf379ed1bf8de0  HAR/UCI HAR Dataset/activity_labels.txt
+b384889885b1c8680ecf250e0e605b4c79536cdf09ce9f2fa7225a3c6773b5c7  HAR/UCI HAR Dataset/features.txt
+9c1246099c8d5463779eec5a3845cc3898df9d8c715441ab2a1232d4421fc42f  HAR/UCI HAR Dataset/train/X_train.txt
+415b3357e2e2d5e70a45c781947c6bdd80e0410a579d862eedcd6bbce3c694ef  HAR/UCI HAR Dataset/train/y_train.txt
+66e1e2fbe9b396fa5155f531dc3348c803f503be663e2318772d49947db9153a  HAR/UCI HAR Dataset/train/subject_train.txt
+99035209add50d17650e847d8a4658d784a5707466ebb7c2deb97c28e5250a78  HAR/UCI HAR Dataset/test/X_test.txt
+2a94cb53ca46b956c1b2aebd4a09a72badd8a8e9ea9cdfe9f31b3306a08666bb  HAR/UCI HAR Dataset/test/y_test.txt
+63b8c577f4a85431c06bd87f6384608c90a9f72f05c7956dd21255dc63515c07  HAR/UCI HAR Dataset/test/subject_test.txt
+b083abfe759dea1b8f5eae01f2bef135bbecb25246c8d1eb52afdbfadd3e883a  WISDM/WISDM_ar_v1.1_transformed.arff
